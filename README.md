@@ -4,9 +4,9 @@
 
 Downloads for Kinevo, a video editor where AI edits on a real timeline and every change it makes stays yours to undo or move.
 
-**[Download](https://kinevo.pages.dev/download/)** ·
+**[Download](https://kinevo-app.pages.dev/download/)** ·
 [All releases](https://github.com/me-sayanghosh/kinevo-releases/releases) ·
-[Website](https://kinevo.pages.dev/)
+[Website](https://kinevo-app.pages.dev/)
 
 ## What each release holds
 
